@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow & Grow Co.</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import from Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .scroll-smooth-effect {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="scroll-smooth-effect">
+
+    <!-- Header Section -->
+    <header class="bg-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="text-3xl font-bold text-gray-800">
+                Glow & Grow Co.
+            </a>
+
+            <!-- Navigation -->
+            <nav class="hidden md:flex space-x-8 text-lg">
+                <a href="#hero" class="text-gray-600 hover:text-pink-500 transition-colors duration-300">Home</a>
+                <a href="#products" class="text-gray-600 hover:text-pink-500 transition-colors duration-300">Products</a>
+                <a href="#about" class="text-gray-600 hover:text-pink-500 transition-colors duration-300">About Us</a>
+                <a href="#contact" class="text-gray-600 hover:text-pink-500 transition-colors duration-300">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Button (Hamburger) -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-gray-800 hover:text-pink-500 focus:outline-none">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#hero" class="block py-3 px-6 text-gray-800 hover:bg-gray-100 transition-colors duration-300">Home</a>
+            <a href="#products" class="block py-3 px-6 text-gray-800 hover:bg-gray-100 transition-colors duration-300">Products</a>
+            <a href="#about" class="block py-3 px-6 text-gray-800 hover:bg-gray-100 transition-colors duration-300">About Us</a>
+            <a href="#contact" class="block py-3 px-6 text-gray-800 hover:bg-gray-100 transition-colors duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative bg-pink-100 py-20 md:py-32 overflow-hidden">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+                <!-- Text Content -->
+                <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0 z-10">
+                    <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                        Discover Your Natural Glow
+                    </h1>
+                    <p class="mt-4 text-xl text-gray-600">
+                        Handcrafted, natural beauty products for a healthier you.
+                    </p>
+                    <a href="#products" class="mt-8 inline-block px-8 py-4 bg-pink-500 text-white text-lg font-medium rounded-full shadow-lg hover:bg-pink-600 transition-transform transform hover:scale-105 duration-300">
+                        Shop Now
+                    </a>
+                </div>
+                
+                <!-- Image Section -->
+                <div class="md:w-1/2 flex justify-center z-10">
+                    <img src="https://placehold.co/500x500/fecaca/9d174d?text=Beauty+Products" alt="Hero Image" class="rounded-full shadow-2xl w-full max-w-xs md:max-w-md animate-pulse">
+                </div>
+            </div>
+            <!-- Background Shape -->
+            <div class="absolute bottom-0 left-0 w-full h-1/2 bg-white transform -skew-y-3 origin-bottom-left"></div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section id="products" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">Featured Products</h2>
+                <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Product Card 1 -->
+                    <div class="bg-gray-50 p-6 rounded-3xl shadow-lg transform transition-transform hover:scale-105 duration-300">
+                        <img src="https://placehold.co/400x400/fff3f7/9d174d?text=Product+1" alt="Product 1" class="w-full h-auto rounded-xl object-cover mb-4">
+                        <h3 class="text-2xl font-semibold text-gray-900">Hydrating Face Serum</h3>
+                        <p class="text-gray-600 mt-2">A lightweight serum with hyaluronic acid for intense hydration.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-2xl font-bold text-pink-500">$29.99</span>
+                            <button class="px-6 py-3 bg-pink-500 text-white rounded-full font-medium hover:bg-pink-600 transition-colors duration-300">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="bg-gray-50 p-6 rounded-3xl shadow-lg transform transition-transform hover:scale-105 duration-300">
+                        <img src="https://placehold.co/400x400/fff3f7/9d174d?text=Product+2" alt="Product 2" class="w-full h-auto rounded-xl object-cover mb-4">
+                        <h3 class="text-2xl font-semibold text-gray-900">Revitalizing Clay Mask</h3>
+                        <p class="text-gray-600 mt-2">Detoxifying clay mask to purify pores and brighten skin.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-2xl font-bold text-pink-500">$24.99</span>
+                            <button class="px-6 py-3 bg-pink-500 text-white rounded-full font-medium hover:bg-pink-600 transition-colors duration-300">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="bg-gray-50 p-6 rounded-3xl shadow-lg transform transition-transform hover:scale-105 duration-300">
+                        <img src="https://placehold.co/400x400/fff3f7/9d174d?text=Product+3" alt="Product 3" class="w-full h-auto rounded-xl object-cover mb-4">
+                        <h3 class="text-2xl font-semibold text-gray-900">Nourishing Body Oil</h3>
+                        <p class="text-gray-600 mt-2">A luxurious body oil blend for silky, smooth, and supple skin.</p>
+                        <div class="mt-4 flex items-center justify-between">
+                            <span class="text-2xl font-bold text-pink-500">$19.99</span>
+                            <button class="px-6 py-3 bg-pink-500 text-white rounded-full font-medium hover:bg-pink-600 transition-colors duration-300">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 bg-pink-50">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://placehold.co/600x400/fecaca/9d174d?text=About+Us" alt="About Us Image" class="rounded-3xl shadow-2xl">
+                </div>
+                <div class="md:w-1/2 md:pl-12 text-center md:text-left">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">Our Philosophy</h2>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        At Glow & Grow Co., we believe that true beauty comes from nature. Our products are made with ethically sourced, high-quality ingredients, free from harsh chemicals and parabens. We are committed to creating a line that not only makes you look good but also feels good. Our mission is to provide effective, safe, and sustainable beauty solutions for everyone.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">What Our Customers Say</h2>
+                <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-gray-50 p-8 rounded-3xl shadow-lg">
+                        <p class="text-lg text-gray-700 italic">"I've struggled to find products that don't irritate my sensitive skin. Glow & Grow Co. has been a lifesaver. My skin feels so much healthier!"</p>
+                        <div class="mt-6 flex items-center">
+                            <img class="w-12 h-12 rounded-full object-cover mr-4" src="https://placehold.co/100x100/e0e0e0/555?text=J" alt="Customer Photo">
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Jane Doe</h4>
+                                <p class="text-sm text-gray-500">Satisfied Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-gray-50 p-8 rounded-3xl shadow-lg">
+                        <p class="text-lg text-gray-700 italic">"The body oil is absolutely amazing. It smells incredible and leaves my skin feeling incredibly soft and nourished. Highly recommend!"</p>
+                        <div class="mt-6 flex items-center">
+                            <img class="w-12 h-12 rounded-full object-cover mr-4" src="https://placehold.co/100x100/e0e0e0/555?text=A" alt="Customer Photo">
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Alex Chen</h4>
+                                <p class="text-sm text-gray-500">Verified Buyer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-gray-50 p-8 rounded-3xl shadow-lg">
+                        <p class="text-lg text-gray-700 italic">"I love that these products are eco-friendly. It's a brand I can feel good about supporting, and the results are fantastic!"</p>
+                        <div class="mt-6 flex items-center">
+                            <img class="w-12 h-12 rounded-full object-cover mr-4" src="https://placehold.co/100x100/e0e0e0/555?text=L" alt="Customer Photo">
+                            <div>
+                                <h4 class="font-semibold text-gray-900">Lisa Rodriguez</h4>
+                                <p class="text-sm text-gray-500">Brand Advocate</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="bg-gray-800 py-12">
+        <div class="container mx-auto px-6 text-center text-white">
+            <h3 class="text-3xl font-bold mb-4">Contact Us</h3>
+            <p class="text-lg text-gray-300">Email: info@glowandgrow.co</p>
+            <p class="text-lg text-gray-300 mt-2">Phone: +1 (555) 123-4567</p>
+            <div class="mt-8 flex justify-center space-x-6">
+                <!-- Social Media Icons (using SVG) -->
+                <a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.013 4.858.071l-.196 1.839c-1.258-.052-1.637-.061-4.662-.061s-3.404.009-4.662.061l-.196-1.839c1.274-.058 1.654-.071 4.858-.071zm0 2.298c-3.13 0-3.483.011-4.732.065l-.206 1.942c1.235-.054 1.58-.063 4.638-.063s3.403.009 4.638.063l-.206-1.942c-1.249-.054-1.602-.065-4.732-.065zm0 2.304c-2.99 0-3.324.009-4.509.055l-.216 2.031c1.178-.046 1.49-.055 4.725-.055s3.547.009 4.725.055l-.216-2.031c-1.185-.046-1.519-.055-4.509-.055zm0 2.298c-2.85 0-3.16.009-4.283.048l-.228 2.14c1.114-.039 1.41-.048 4.511-.048s3.397.009 4.511.048l-.228-2.14c-1.123-.039-1.433-.048-4.283-.048zm0 2.304c-2.709 0-2.993.008-4.053.039l-.234 2.193c1.066-.031 1.346-.039 4.287-.039s3.221.008 4.287.039l-.234-2.193c-1.06-.031-1.344-.039-4.053-.039zm0 2.297c-2.56 0-2.82.007-3.8.033l-.242 2.261c.98-.026 1.23-.033 4.042-.033s3.062.007 4.042.033l-.242-2.261c-.98-.026-1.24-.033-3.8-.033zm0 2.297c-2.417 0-2.656.006-3.565.028l-.249 2.333c.92-.022 1.15-.028 3.784-.028s2.864.006 3.784.028l-.249-2.333c-.909-.022-1.148-.028-3.565-.028zm0 2.304c-2.268 0-2.483.005-3.29.023l-.254 2.38c.813-.018 1.018-.023 3.544-.023s2.731.005 3.544.023l-.254-2.38c-.807-.018-1.022-.023-3.29-.023z"/></svg>
+                </a>
+                <a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.013 4.858.071l-.196 1.839c-1.258-.052-1.637-.061-4.662-.061s-3.404.009-4.662.061l-.196-1.839c1.274-.058 1.654-.071 4.858-.071zm0 2.298c-3.13 0-3.483.011-4.732.065l-.206 1.942c1.235-.054 1.58-.063 4.638-.063s3.403.009 4.638.063l-.206-1.942c-1.249-.054-1.602-.065-4.732-.065zm0 2.304c-2.99 0-3.324.009-4.509.055l-.216 2.031c1.178-.046 1.49-.055 4.725-.055s3.547.009 4.725.055l-.216-2.031c-1.185-.046-1.519-.055-4.509-.055zm0 2.298c-2.85 0-3.16.009-4.283.048l-.228 2.14c1.114-.039 1.41-.048 4.511-.048s3.397.009 4.511.048l-.228-2.14c-1.123-.039-1.433-.048-4.283-.048zm0 2.304c-2.709 0-2.993.008-4.053.039l-.234 2.193c1.066-.031 1.346-.039 4.287-.039s3.221.008 4.287.039l-.234-2.193c-1.06-.031-1.344-.039-4.053-.039zm0 2.297c-2.56 0-2.82.007-3.8.033l-.242 2.261c.98-.026 1.23-.033 4.042-.033s3.062.007 4.042.033l-.242-2.261c-.98-.026-1.24-.033-3.8-.033zm0 2.297c-2.417 0-2.656.006-3.565.028l-.249 2.333c.92-.022 1.15-.028 3.784-.028s2.864.006 3.784.028l-.249-2.333c-.909-.022-1.148-.028-3.565-.028zm0 2.304c-2.268 0-2.483.005-3.29.023l-.254 2.38c.813-.018 1.018-.023 3.544-.023s2.731.005 3.544.023l-.254-2.38c-.807-.018-1.022-.023-3.29-.023z"/></svg>
+                </a>
+                <a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.013 4.858.071l-.196 1.839c-1.258-.052-1.637-.061-4.662-.061s-3.404.009-4.662.061l-.196-1.839c1.274-.058 1.654-.071 4.858-.071zm0 2.298c-3.13 0-3.483.011-4.732.065l-.206 1.942c1.235-.054 1.58-.063 4.638-.063s3.403.009 4.638.063l-.206-1.942c-1.249-.054-1.602-.065-4.732-.065zm0 2.304c-2.99 0-3.324.009-4.509.055l-.216 2.031c1.178-.046 1.49-.055 4.725-.055s3.547.009 4.725.055l-.216-2.031c-1.185-.046-1.519-.055-4.509-.055zm0 2.298c-2.85 0-3.16.009-4.283.048l-.228 2.14c1.114-.039 1.41-.048 4.511-.048s3.397.009 4.511.048l-.228-2.14c-1.123-.039-1.433-.048-4.283-.048zm0 2.304c-2.709 0-2.993.008-4.053.039l-.234 2.193c1.066-.031 1.346-.039 4.287-.039s3.221.008 4.287.039l-.234-2.193c-1.06-.031-1.344-.039-4.053-.039zm0 2.297c-2.56 0-2.82.007-3.8.033l-.242 2.261c.98-.026 1.23-.033 4.042-.033s3.062.007 4.042.033l-.242-2.261c-.98-.026-1.24-.033-3.8-.033zm0 2.297c-2.417 0-2.656.006-3.565.028l-.249 2.333c.92-.022 1.15-.028 3.784-.028s2.864.006 3.784.028l-.249-2.333c-.909-.022-1.148-.028-3.565-.028zm0 2.304c-2.268 0-2.483.005-3.29.023l-.254 2.38c.813-.018 1.018-.023 3.544-.023s2.731.005 3.544.023l-.254-2.38c-.807-.018-1.022-.023-3.29-.023z"/></svg>
+                </a>
+            </div>
+            <p class="mt-8 text-gray-500 text-sm">&copy; 2025 Glow & Grow Co. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
